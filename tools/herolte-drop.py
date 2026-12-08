@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Put files into the S7's iOS root from TWRP, through the kernel's drop zone.
 
-The 128 MiB of USERDATA right below the persistent log (beyond the 20 GiB
+The 512 MiB of USERDATA right below the persistent log (beyond the 20 GiB
 HFSX volume) hold a package that the kernel writes into the root volume on
 every boot, just before launchd (bsd/dev/herolte_drop.c). Destinations must
 be under /private/var/herolte/; /private/var/herolte/autorun runs once per
@@ -114,7 +114,7 @@ def app_items(src):
 DEV = '/dev/block/platform/155a0000.ufs/by-name/USERDATA'
 BLOCK = 4096
 LOG_BLOCKS = 1 + (4 << 20) // BLOCK
-DROP_BLOCKS = 32768
+DROP_BLOCKS = 131072
 PREFIX = '/private/var/herolte/'
 
 

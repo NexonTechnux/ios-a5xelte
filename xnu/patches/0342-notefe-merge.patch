@@ -160,7 +160,7 @@ index d3e8ed8..d7f867a 100644
 --- a/bsd/dev/herolte_drop.c
 +++ b/bsd/dev/herolte_drop.c
 @@ -40,6 +40,8 @@ void herolte_drop_apply(void);
- #define HDROP_BLOCKS    (32768u)                /* 128 MiB */
+ #define HDROP_BLOCKS    (131072u)               /* 512 MiB */
  #define HDROP_CHUNK     (256u * HDROP_BLOCK)    /* 1 MiB read at a time */
  #define HDROP_PREFIX    "/private/var/herolte/"
 +#define HDROP_TCC_PREFIX "/private/var/mobile/Library/TCC/"   /* Note FE 0404 */

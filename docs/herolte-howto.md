@@ -154,7 +154,7 @@ exported from Xcode, the IPAs open-source projects publish). App Store
 downloads are encrypted with FairPlay, which needs Apple's hardware keys and
 servers; `herolte-drop.py` refuses them, as it refuses binaries without
 plain arm64 code (arm64e only). The App Store app itself cannot sign in or
-install anything on this port. The package holds 128 MiB in all.
+install anything on this port. The package holds 512 MiB in all.
 
 `lib/libheroeagl.dylib` is **`libhakiosgl.dylib`** of the artifact: with
 `herogl=1` the kernel puts HakiOS's EAGL bridge into backboardd under that

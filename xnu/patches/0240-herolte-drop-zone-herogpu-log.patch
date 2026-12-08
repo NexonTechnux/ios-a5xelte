@@ -20,7 +20,7 @@ index 0000000..ee81faf
 + * HEROLTE drop zone: files for the iOS root written from TWRP, without
 + * rebuilding the root image (the S7 has no network to copy them over).
 + *
-+ * The 128 MiB of USERDATA right below the persistent log (herolte_ufs.c)
++ * The 512 MiB of USERDATA right below the persistent log (herolte_ufs.c)
 + * are beyond the 20 GiB HFSX volume. tools/herolte-drop.py packs files
 + * there with dd:
 + *   block 0: "HERODRP1" | u32 version 1 | u32 entry count | u64 bytes | u64 id
@@ -49,7 +49,7 @@ index 0000000..ee81faf
 +void herolte_drop_apply(void);
 +
 +#define HDROP_BLOCK     4096u
-+#define HDROP_BLOCKS    (32768u)                /* 128 MiB */
++#define HDROP_BLOCKS    (131072u)               /* 512 MiB */
 +#define HDROP_CHUNK     (256u * HDROP_BLOCK)    /* 1 MiB read at a time */
 +#define HDROP_PREFIX    "/private/var/herolte/"
 +#define HDROP_MAX_PATH  255u
